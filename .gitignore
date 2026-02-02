@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Obsidian cache / workspace (per-device)
+.obsidian/workspace*
+.obsidian/cache/
+.obsidian/history/
+
+# Optional: if you don't want to sync plugins, uncomment:
+# .obsidian/plugins/
