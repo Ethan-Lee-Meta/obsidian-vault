@@ -21,9 +21,9 @@ steps: []
 - 
 
 ## 参考卡片（链接到本配方的卡片）
-~~~dataview
+```dataview
 TABLE model, aspect_ratio, status, date
 FROM "02_Prompts/Cards"
 WHERE contains(file.outlinks, this.file.link)
 SORT date DESC
-~~~
+```

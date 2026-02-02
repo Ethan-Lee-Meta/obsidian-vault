@@ -17,8 +17,8 @@ pitfalls: []
 - 
 
 ## 证据（引用到本词条的卡片）
-~~~dataview
+```dataview
 LIST FROM "02_Prompts/Cards"
 WHERE contains(file.outlinks, this.file.link)
 SORT date DESC
-~~~
+```
